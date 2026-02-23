@@ -1,0 +1,919 @@
+# Scaffold Context — Generated File Contents
+
+These files are pre-generated. Do NOT Read them — their contents are below.
+EXCEPTION: DashboardOverview.tsx is NOT included here. You MUST Read it with the Read tool before Write.
+Your job: Analyze data (1-2 sentences), Edit Layout.tsx (title), Read then Write DashboardOverview.tsx (once), Deploy.
+index.css is pre-generated with the shared design system. Do NOT edit it.
+src/config/ai-features.ts is editable — set AI_PHOTO_SCAN['Entity'] = true to enable photo scan in dialogs.
+NEVER use Bash cat/echo/heredoc for file operations — always use Read/Write/Edit tools.
+
+Generated 29 scaffold files:
+  - src/App.tsx
+  - src/components/Layout.tsx
+  - src/components/PageShell.tsx
+  - src/pages/DashboardOverview.tsx
+  - src/components/ConfirmDialog.tsx
+  - src/components/StatCard.tsx
+  - src/index.css
+  - src/lib/ai.ts
+  - src/lib/chat-context.ts
+  - src/components/ChatWidget.tsx
+  - src/config/ai-features.ts
+  - src/lib/formatters.ts
+  - src/hooks/useDashboardData.ts
+  - src/types/enriched.ts
+  - src/lib/enrich.ts
+  - src/pages/KurzregistrierungPage.tsx
+  - src/components/dialogs/KurzregistrierungDialog.tsx
+  - src/pages/TeilnehmerregistrierungPage.tsx
+  - src/components/dialogs/TeilnehmerregistrierungDialog.tsx
+  - src/pages/TeambildungPage.tsx
+  - src/components/dialogs/TeambildungDialog.tsx
+  - src/pages/ProjektregistrierungPage.tsx
+  - src/components/dialogs/ProjektregistrierungDialog.tsx
+  - src/pages/ProjektdefinitionPage.tsx
+  - src/components/dialogs/ProjektdefinitionDialog.tsx
+  - src/pages/ProjektabgabePage.tsx
+  - src/components/dialogs/ProjektabgabeDialog.tsx
+  - src/pages/PitchPraesentationPage.tsx
+  - src/components/dialogs/PitchPraesentationDialog.tsx
+
+## src/types/app.ts
+```
+// AUTOMATICALLY GENERATED TYPES - DO NOT EDIT
+
+export interface Kurzregistrierung {
+  record_id: string;
+  createdat: string;
+  updatedat: string | null;
+  fields: {
+    nachname?: string;
+    email?: string;
+    vorname?: string;
+  };
+}
+
+export interface Teilnehmerregistrierung {
+  record_id: string;
+  createdat: string;
+  updatedat: string | null;
+  fields: {
+    vorname?: string;
+    nachname?: string;
+    email?: string;
+    telefon?: string;
+    studiengang?: string;
+    semester?: number;
+    matrikelnummer?: string;
+    vorerfahrung?: string;
+    gruppe?: string;
+    gruppenzusammensetzung?: string;
+    ich_bin_noch_aktiv?: string;
+    thema?: string;
+    abgegeben?: string;
+    studienarbeit?: string;
+    praesenation?: string;
+    link_zum_mvp?: string;
+    zusatzdatei_1?: string;
+    zusatzdatei_2?: string;
+    anmerkungen?: string;
+    anmerkungen2?: string;
+  };
+}
+
+export interface Teambildung {
+  record_id: string;
+  createdat: string;
+  updatedat: string | null;
+  fields: {
+    teamname?: string;
+    teammitglieder?: string;
+    teamleiter?: string; // applookup -> URL zu 'Teilnehmerregistrierung' Record
+    kontakt_email?: string;
+  };
+}
+
+export interface Projektregistrierung {
+  record_id: string;
+  createdat: string;
+  updatedat: string | null;
+  fields: {
+    projekt_problembereich?: 'bildung' | 'umwelt_nachhaltigkeit' | 'gesundheitswesen' | 'mobilitaet_transport' | 'digitalisierung' | 'soziale_probleme' | 'wirtschaft_finanzen' | 'energie';
+    projekt_problem?: string;
+    projekt_loesung?: string;
+    projekt_zielgruppe?: string;
+    team_auswahl?: string; // applookup -> URL zu 'Teambildung' Record
+  };
+}
+
+export interface Projektdefinition {
+  record_id: string;
+  createdat: string;
+  updatedat: string | null;
+  fields: {
+    team?: string; // applookup -> URL zu 'Teambildung' Record
+    problembereich?: 'gesundheitswesen' | 'bildung' | 'umwelt_nachhaltigkeit' | 'mobilitaet_transport' | 'digitalisierung' | 'soziale_probleme' | 'wirtschaft_finanzen' | 'energie';
+    problem_beschreibung?: string;
+    loesung_beschreibung?: string;
+    zielgruppe?: string;
+    marketingkonzept?: string;
+    preismodell?: string;
+    business_model_canvas?: string;
+  };
+}
+
+export interface Projektabgabe {
+  record_id: string;
+  createdat: string;
+  updatedat: string | null;
+  fields: {
+    projekt?: string; // applookup -> URL zu 'Projektdefinition' Record
+    abgabe_datum?: string; // Format: YYYY-MM-DD oder ISO String
+    projektdokumentation?: string;
+    praesentation?: string;
+    business_model_canvas_final?: string;
+    zusaetzliche_materialien?: string;
+    projektzusammenfassung?: string;
+    lessons_learned?: string;
+  };
+}
+
+export interface PitchPraesentation {
+  record_id: string;
+  createdat: string;
+  updatedat: string | null;
+  fields: {
+    projekt_pitch?: string; // applookup -> URL zu 'Projektdefinition' Record
+    pitch_datum?: string; // Format: YYYY-MM-DD oder ISO String
+    pitch_dauer?: number;
+    pitch_folien?: string;
+    demo_material?: string;
+    innovation_bewertung?: 'sehr_gut' | 'gut' | 'befriedigend' | 'ausreichend' | 'mangelhaft';
+    umsetzbarkeit_bewertung?: 'sehr_gut' | 'gut' | 'befriedigend' | 'ausreichend' | 'mangelhaft';
+    praesentation_bewertung?: 'ausreichend' | 'mangelhaft' | 'sehr_gut' | 'gut' | 'befriedigend';
+    feedback?: string;
+  };
+}
+
+export const APP_IDS = {
+  KURZREGISTRIERUNG: '699c653eb3723d09e88738f6',
+  TEILNEHMERREGISTRIERUNG: '699c6552572cb23a0709bec2',
+  TEAMBILDUNG: '699c6553d29a535722a2eaca',
+  PROJEKTREGISTRIERUNG: '699c6553e28c680d95c7a8ec',
+  PROJEKTDEFINITION: '699c6554365748d70c54de62',
+  PROJEKTABGABE: '699c655521b90fee553e795c',
+  PITCH_PRAESENTATION: '699c6556bcef9ab869c45d9b',
+} as const;
+
+// Helper Types for creating new records
+export type CreateKurzregistrierung = Kurzregistrierung['fields'];
+export type CreateTeilnehmerregistrierung = Teilnehmerregistrierung['fields'];
+export type CreateTeambildung = Teambildung['fields'];
+export type CreateProjektregistrierung = Projektregistrierung['fields'];
+export type CreateProjektdefinition = Projektdefinition['fields'];
+export type CreateProjektabgabe = Projektabgabe['fields'];
+export type CreatePitchPraesentation = PitchPraesentation['fields'];
+```
+
+## src/services/livingAppsService.ts
+```
+// AUTOMATICALLY GENERATED SERVICE
+import { APP_IDS } from '@/types/app';
+import type { Kurzregistrierung, Teilnehmerregistrierung, Teambildung, Projektregistrierung, Projektdefinition, Projektabgabe, PitchPraesentation } from '@/types/app';
+
+// Base Configuration
+const API_BASE_URL = 'https://my.living-apps.de/rest';
+
+// --- HELPER FUNCTIONS ---
+export function extractRecordId(url: string | null | undefined): string | null {
+  if (!url) return null;
+  // Extrahiere die letzten 24 Hex-Zeichen mit Regex
+  const match = url.match(/([a-f0-9]{24})$/i);
+  return match ? match[1] : null;
+}
+
+export function createRecordUrl(appId: string, recordId: string): string {
+  return `https://my.living-apps.de/rest/apps/${appId}/records/${recordId}`;
+}
+
+async function callApi(method: string, endpoint: string, data?: any) {
+  const response = await fetch(`${API_BASE_URL}${endpoint}`, {
+    method,
+    headers: { 'Content-Type': 'application/json' },
+    credentials: 'include',  // Nutze Session Cookies für Auth
+    body: data ? JSON.stringify(data) : undefined
+  });
+  if (!response.ok) throw new Error(await response.text());
+  // DELETE returns often empty body or simple status
+  if (method === 'DELETE') return true;
+  return response.json();
+}
+
+export class LivingAppsService {
+  // --- KURZREGISTRIERUNG ---
+  static async getKurzregistrierung(): Promise<Kurzregistrierung[]> {
+    const data = await callApi('GET', `/apps/${APP_IDS.KURZREGISTRIERUNG}/records`);
+    return Object.entries(data).map(([id, rec]: [string, any]) => ({
+      record_id: id, ...rec
+    }));
+  }
+  static async getKurzregistrierungEntry(id: string): Promise<Kurzregistrierung | undefined> {
+    const data = await callApi('GET', `/apps/${APP_IDS.KURZREGISTRIERUNG}/records/${id}`);
+    return { record_id: data.id, ...data };
+  }
+  static async createKurzregistrierungEntry(fields: Kurzregistrierung['fields']) {
+    return callApi('POST', `/apps/${APP_IDS.KURZREGISTRIERUNG}/records`, { fields });
+  }
+  static async updateKurzregistrierungEntry(id: string, fields: Partial<Kurzregistrierung['fields']>) {
+    return callApi('PATCH', `/apps/${APP_IDS.KURZREGISTRIERUNG}/records/${id}`, { fields });
+  }
+  static async deleteKurzregistrierungEntry(id: string) {
+    return callApi('DELETE', `/apps/${APP_IDS.KURZREGISTRIERUNG}/records/${id}`);
+  }
+
+  // --- TEILNEHMERREGISTRIERUNG ---
+  static async getTeilnehmerregistrierung(): Promise<Teilnehmerregistrierung[]> {
+    const data = await callApi('GET', `/apps/${APP_IDS.TEILNEHMERREGISTRIERUNG}/records`);
+    return Object.entries(data).map(([id, rec]: [string, any]) => ({
+      record_id: id, ...rec
+    }));
+  }
+  static async getTeilnehmerregistrierungEntry(id: string): Promise<Teilnehmerregistrierung | undefined> {
+    const data = await callApi('GET', `/apps/${APP_IDS.TEILNEHMERREGISTRIERUNG}/records/${id}`);
+    return { record_id: data.id, ...data };
+  }
+  static async createTeilnehmerregistrierungEntry(fields: Teilnehmerregistrierung['fields']) {
+    return callApi('POST', `/apps/${APP_IDS.TEILNEHMERREGISTRIERUNG}/records`, { fields });
+  }
+  static async updateTeilnehmerregistrierungEntry(id: string, fields: Partial<Teilnehmerregistrierung['fields']>) {
+    return callApi('PATCH', `/apps/${APP_IDS.TEILNEHMERREGISTRIERUNG}/records/${id}`, { fields });
+  }
+  static async deleteTeilnehmerregistrierungEntry(id: string) {
+    return callApi('DELETE', `/apps/${APP_IDS.TEILNEHMERREGISTRIERUNG}/records/${id}`);
+  }
+
+  // --- TEAMBILDUNG ---
+  static async getTeambildung(): Promise<Teambildung[]> {
+    const data = await callApi('GET', `/apps/${APP_IDS.TEAMBILDUNG}/records`);
+    return Object.entries(data).map(([id, rec]: [string, any]) => ({
+      record_id: id, ...rec
+    }));
+  }
+  static async getTeambildungEntry(id: string): Promise<Teambildung | undefined> {
+    const data = await callApi('GET', `/apps/${APP_IDS.TEAMBILDUNG}/records/${id}`);
+    return { record_id: data.id, ...data };
+  }
+  static async createTeambildungEntry(fields: Teambildung['fields']) {
+    return callApi('POST', `/apps/${APP_IDS.TEAMBILDUNG}/records`, { fields });
+  }
+  static async updateTeambildungEntry(id: string, fields: Partial<Teambildung['fields']>) {
+    return callApi('PATCH', `/apps/${APP_IDS.TEAMBILDUNG}/records/${id}`, { fields });
+  }
+  static async deleteTeambildungEntry(id: string) {
+    return callApi('DELETE', `/apps/${APP_IDS.TEAMBILDUNG}/records/${id}`);
+  }
+
+  // --- PROJEKTREGISTRIERUNG ---
+  static async getProjektregistrierung(): Promise<Projektregistrierung[]> {
+    const data = await callApi('GET', `/apps/${APP_IDS.PROJEKTREGISTRIERUNG}/records`);
+    return Object.entries(data).map(([id, rec]: [string, any]) => ({
+      record_id: id, ...rec
+    }));
+  }
+  static async getProjektregistrierungEntry(id: string): Promise<Projektregistrierung | undefined> {
+    const data = await callApi('GET', `/apps/${APP_IDS.PROJEKTREGISTRIERUNG}/records/${id}`);
+    return { record_id: data.id, ...data };
+  }
+  static async createProjektregistrierungEntry(fields: Projektregistrierung['fields']) {
+    return callApi('POST', `/apps/${APP_IDS.PROJEKTREGISTRIERUNG}/records`, { fields });
+  }
+  static async updateProjektregistrierungEntry(id: string, fields: Partial<Projektregistrierung['fields']>) {
+    return callApi('PATCH', `/apps/${APP_IDS.PROJEKTREGISTRIERUNG}/records/${id}`, { fields });
+  }
+  static async deleteProjektregistrierungEntry(id: string) {
+    return callApi('DELETE', `/apps/${APP_IDS.PROJEKTREGISTRIERUNG}/records/${id}`);
+  }
+
+  // --- PROJEKTDEFINITION ---
+  static async getProjektdefinition(): Promise<Projektdefinition[]> {
+    const data = await callApi('GET', `/apps/${APP_IDS.PROJEKTDEFINITION}/records`);
+    return Object.entries(data).map(([id, rec]: [string, any]) => ({
+      record_id: id, ...rec
+    }));
+  }
+  static async getProjektdefinitionEntry(id: string): Promise<Projektdefinition | undefined> {
+    const data = await callApi('GET', `/apps/${APP_IDS.PROJEKTDEFINITION}/records/${id}`);
+    return { record_id: data.id, ...data };
+  }
+  static async createProjektdefinitionEntry(fields: Projektdefinition['fields']) {
+    return callApi('POST', `/apps/${APP_IDS.PROJEKTDEFINITION}/records`, { fields });
+  }
+  static async updateProjektdefinitionEntry(id: string, fields: Partial<Projektdefinition['fields']>) {
+    return callApi('PATCH', `/apps/${APP_IDS.PROJEKTDEFINITION}/records/${id}`, { fields });
+  }
+  static async deleteProjektdefinitionEntry(id: string) {
+    return callApi('DELETE', `/apps/${APP_IDS.PROJEKTDEFINITION}/records/${id}`);
+  }
+
+  // --- PROJEKTABGABE ---
+  static async getProjektabgabe(): Promise<Projektabgabe[]> {
+    const data = await callApi('GET', `/apps/${APP_IDS.PROJEKTABGABE}/records`);
+    return Object.entries(data).map(([id, rec]: [string, any]) => ({
+      record_id: id, ...rec
+    }));
+  }
+  static async getProjektabgabeEntry(id: string): Promise<Projektabgabe | undefined> {
+    const data = await callApi('GET', `/apps/${APP_IDS.PROJEKTABGABE}/records/${id}`);
+    return { record_id: data.id, ...data };
+  }
+  static async createProjektabgabeEntry(fields: Projektabgabe['fields']) {
+    return callApi('POST', `/apps/${APP_IDS.PROJEKTABGABE}/records`, { fields });
+  }
+  static async updateProjektabgabeEntry(id: string, fields: Partial<Projektabgabe['fields']>) {
+    return callApi('PATCH', `/apps/${APP_IDS.PROJEKTABGABE}/records/${id}`, { fields });
+  }
+  static async deleteProjektabgabeEntry(id: string) {
+    return callApi('DELETE', `/apps/${APP_IDS.PROJEKTABGABE}/records/${id}`);
+  }
+
+  // --- PITCH_PRAESENTATION ---
+  static async getPitchPraesentation(): Promise<PitchPraesentation[]> {
+    const data = await callApi('GET', `/apps/${APP_IDS.PITCH_PRAESENTATION}/records`);
+    return Object.entries(data).map(([id, rec]: [string, any]) => ({
+      record_id: id, ...rec
+    }));
+  }
+  static async getPitchPraesentationEntry(id: string): Promise<PitchPraesentation | undefined> {
+    const data = await callApi('GET', `/apps/${APP_IDS.PITCH_PRAESENTATION}/records/${id}`);
+    return { record_id: data.id, ...data };
+  }
+  static async createPitchPraesentationEntry(fields: PitchPraesentation['fields']) {
+    return callApi('POST', `/apps/${APP_IDS.PITCH_PRAESENTATION}/records`, { fields });
+  }
+  static async updatePitchPraesentationEntry(id: string, fields: Partial<PitchPraesentation['fields']>) {
+    return callApi('PATCH', `/apps/${APP_IDS.PITCH_PRAESENTATION}/records/${id}`, { fields });
+  }
+  static async deletePitchPraesentationEntry(id: string) {
+    return callApi('DELETE', `/apps/${APP_IDS.PITCH_PRAESENTATION}/records/${id}`);
+  }
+
+}
+```
+
+## src/App.tsx
+```
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { Layout } from '@/components/Layout';
+import DashboardOverview from '@/pages/DashboardOverview';
+import KurzregistrierungPage from '@/pages/KurzregistrierungPage';
+import TeilnehmerregistrierungPage from '@/pages/TeilnehmerregistrierungPage';
+import TeambildungPage from '@/pages/TeambildungPage';
+import ProjektregistrierungPage from '@/pages/ProjektregistrierungPage';
+import ProjektdefinitionPage from '@/pages/ProjektdefinitionPage';
+import ProjektabgabePage from '@/pages/ProjektabgabePage';
+import PitchPraesentationPage from '@/pages/PitchPraesentationPage';
+
+export default function App() {
+  return (
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route index element={<DashboardOverview />} />
+          <Route path="kurzregistrierung" element={<KurzregistrierungPage />} />
+          <Route path="teilnehmerregistrierung" element={<TeilnehmerregistrierungPage />} />
+          <Route path="teambildung" element={<TeambildungPage />} />
+          <Route path="projektregistrierung" element={<ProjektregistrierungPage />} />
+          <Route path="projektdefinition" element={<ProjektdefinitionPage />} />
+          <Route path="projektabgabe" element={<ProjektabgabePage />} />
+          <Route path="pitch-praesentation" element={<PitchPraesentationPage />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  );
+}
+```
+
+## src/components/Layout.tsx
+```
+import { NavLink, Outlet } from 'react-router-dom';
+import { FileText, FolderKanban, LayoutDashboard, Menu, Users, X } from 'lucide-react';
+import { useState } from 'react';
+import ChatWidget from '@/components/ChatWidget';
+
+// ⚡ Customize these for your app
+const APP_TITLE = 'Dashboard';
+const APP_SUBTITLE = 'Verwaltung';
+
+const navigation = [
+  { name: 'Übersicht', href: '/', icon: LayoutDashboard },
+  { name: 'Kurzregistrierung', href: '/kurzregistrierung', icon: FileText },
+  { name: 'Teilnehmerregistrierung', href: '/teilnehmerregistrierung', icon: Users },
+  { name: 'Teambildung', href: '/teambildung', icon: Users },
+  { name: 'Projektregistrierung', href: '/projektregistrierung', icon: FolderKanban },
+  { name: 'Projektdefinition', href: '/projektdefinition', icon: FolderKanban },
+  { name: 'Projektabgabe', href: '/projektabgabe', icon: FolderKanban },
+  { name: 'Pitch-Präsentation', href: '/pitch-praesentation', icon: FileText },
+];
+
+export function Layout() {
+  const [sidebarOpen, setSidebarOpen] = useState(false);
+
+  return (
+    <div className="min-h-screen bg-background">
+      {sidebarOpen && (
+        <div
+          className="fixed inset-0 bg-black/50 backdrop-blur-sm z-40 lg:hidden"
+          onClick={() => setSidebarOpen(false)}
+        />
+      )}
+
+      <aside
+        className={`
+          fixed top-0 left-0 z-50 h-full w-64 bg-sidebar border-r border-sidebar-border
+          transform transition-transform duration-200 ease-in-out
+          ${sidebarOpen ? 'translate-x-0' : '-translate-x-full'}
+          lg:translate-x-0
+        `}
+      >
+        <div className="flex items-center justify-between px-5 py-6 border-b border-sidebar-border">
+          <div className="flex items-center gap-3">
+            <div className="w-9 h-9 rounded-xl bg-sidebar-primary flex items-center justify-center shadow-sm">
+              <FileText size={16} className="text-sidebar-primary-foreground" />
+            </div>
+            <div>
+              <h1 className="text-sm font-bold tracking-tight text-sidebar-foreground">{APP_TITLE}</h1>
+              <p className="text-xs text-sidebar-foreground/60">{APP_SUBTITLE}</p>
+            </div>
+          </div>
+          <button
+            className="lg:hidden p-1.5 rounded-lg text-sidebar-foreground/60 hover:text-sidebar-foreground transition-colors"
+            onClick={() => setSidebarOpen(false)}
+          >
+            <X size={16} />
+          </button>
+        </div>
+        <nav className="px-3 pt-4 space-y-0.5">
+          <p className="px-3 pb-2 text-xs font-semibold uppercase tracking-widest text-sidebar-foreground/40">
+            Navigation
+          </p>
+          {navigation.map(item => (
+            <NavLink
+              key={item.href}
+              to={item.href}
+              end={item.href === '/'}
+              onClick={() => setSidebarOpen(false)}
+              className={({ isActive }: { isActive: boolean }) =>
+                `flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${
+                  isActive
+                    ? 'bg-sidebar-primary text-sidebar-primary-foreground shadow-sm'
+                    : 'text-sidebar-foreground/70 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground'
+                }`
+              }
+            >
+              <item.icon size={16} className="shrink-0" />
+              {item.name}
+            </NavLink>
+          ))}
+        </nav>
+      </aside>
+
+      <div className="lg:pl-64">
+        <header className="lg:hidden flex items-center gap-4 px-4 py-3 border-b bg-card sticky top-0 z-30">
+          <button
+            className="p-2 rounded-lg hover:bg-accent transition-colors"
+            onClick={() => setSidebarOpen(true)}
+          >
+            <Menu size={18} />
+          </button>
+          <span className="font-semibold text-sm">{APP_TITLE}</span>
+        </header>
+        <main className="p-6 lg:p-8 max-w-screen-2xl">
+          <Outlet />
+        </main>
+      </div>
+
+      <ChatWidget />
+    </div>
+  );
+}
+```
+
+## src/hooks/useDashboardData.ts
+```
+import { useState, useEffect, useMemo, useCallback } from 'react';
+import type { Kurzregistrierung, Teilnehmerregistrierung, Teambildung, Projektregistrierung, Projektdefinition, Projektabgabe, PitchPraesentation } from '@/types/app';
+import { LivingAppsService } from '@/services/livingAppsService';
+
+export function useDashboardData() {
+  const [kurzregistrierung, setKurzregistrierung] = useState<Kurzregistrierung[]>([]);
+  const [teilnehmerregistrierung, setTeilnehmerregistrierung] = useState<Teilnehmerregistrierung[]>([]);
+  const [teambildung, setTeambildung] = useState<Teambildung[]>([]);
+  const [projektregistrierung, setProjektregistrierung] = useState<Projektregistrierung[]>([]);
+  const [projektdefinition, setProjektdefinition] = useState<Projektdefinition[]>([]);
+  const [projektabgabe, setProjektabgabe] = useState<Projektabgabe[]>([]);
+  const [pitchPraesentation, setPitchPraesentation] = useState<PitchPraesentation[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<Error | null>(null);
+
+  const fetchAll = useCallback(async () => {
+    setError(null);
+    try {
+      const [kurzregistrierungData, teilnehmerregistrierungData, teambildungData, projektregistrierungData, projektdefinitionData, projektabgabeData, pitchPraesentationData] = await Promise.all([
+        LivingAppsService.getKurzregistrierung(),
+        LivingAppsService.getTeilnehmerregistrierung(),
+        LivingAppsService.getTeambildung(),
+        LivingAppsService.getProjektregistrierung(),
+        LivingAppsService.getProjektdefinition(),
+        LivingAppsService.getProjektabgabe(),
+        LivingAppsService.getPitchPraesentation(),
+      ]);
+      setKurzregistrierung(kurzregistrierungData);
+      setTeilnehmerregistrierung(teilnehmerregistrierungData);
+      setTeambildung(teambildungData);
+      setProjektregistrierung(projektregistrierungData);
+      setProjektdefinition(projektdefinitionData);
+      setProjektabgabe(projektabgabeData);
+      setPitchPraesentation(pitchPraesentationData);
+    } catch (err) {
+      setError(err instanceof Error ? err : new Error('Fehler beim Laden der Daten'));
+    } finally {
+      setLoading(false);
+    }
+  }, []);
+
+  useEffect(() => { fetchAll(); }, [fetchAll]);
+
+  const teilnehmerregistrierungMap = useMemo(() => {
+    const m = new Map<string, Teilnehmerregistrierung>();
+    teilnehmerregistrierung.forEach(r => m.set(r.record_id, r));
+    return m;
+  }, [teilnehmerregistrierung]);
+
+  const teambildungMap = useMemo(() => {
+    const m = new Map<string, Teambildung>();
+    teambildung.forEach(r => m.set(r.record_id, r));
+    return m;
+  }, [teambildung]);
+
+  const projektdefinitionMap = useMemo(() => {
+    const m = new Map<string, Projektdefinition>();
+    projektdefinition.forEach(r => m.set(r.record_id, r));
+    return m;
+  }, [projektdefinition]);
+
+  return { kurzregistrierung, setKurzregistrierung, teilnehmerregistrierung, setTeilnehmerregistrierung, teambildung, setTeambildung, projektregistrierung, setProjektregistrierung, projektdefinition, setProjektdefinition, projektabgabe, setProjektabgabe, pitchPraesentation, setPitchPraesentation, loading, error, fetchAll, teilnehmerregistrierungMap, teambildungMap, projektdefinitionMap };
+}
+```
+
+## src/types/enriched.ts
+```
+import type { PitchPraesentation, Projektabgabe, Projektdefinition, Projektregistrierung, Teambildung } from './app';
+
+export type EnrichedTeambildung = Teambildung & {
+  teammitgliederName: string;
+  teamleiterName: string;
+};
+
+export type EnrichedProjektregistrierung = Projektregistrierung & {
+  team_auswahlName: string;
+};
+
+export type EnrichedProjektdefinition = Projektdefinition & {
+  teamName: string;
+};
+
+export type EnrichedProjektabgabe = Projektabgabe & {
+  projektName: string;
+};
+
+export type EnrichedPitchPraesentation = PitchPraesentation & {
+  projekt_pitchName: string;
+};
+
+```
+
+## src/lib/enrich.ts
+```
+import type { EnrichedPitchPraesentation, EnrichedProjektabgabe, EnrichedProjektdefinition, EnrichedProjektregistrierung, EnrichedTeambildung } from '@/types/enriched';
+import type { PitchPraesentation, Projektabgabe, Projektdefinition, Projektregistrierung, Teambildung, Teilnehmerregistrierung } from '@/types/app';
+import { extractRecordId } from '@/services/livingAppsService';
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+function resolveDisplay(url: string | undefined, map: Map<string, any>, ...fields: string[]): string {
+  if (!url) return '';
+  const id = extractRecordId(url);
+  if (!id) return '';
+  const r = map.get(id);
+  if (!r) return '';
+  return fields.map(f => String(r.fields[f] ?? '')).join(' ').trim();
+}
+
+interface TeambildungMaps {
+  teilnehmerregistrierungMap: Map<string, Teilnehmerregistrierung>;
+}
+
+export function enrichTeambildung(
+  teambildung: Teambildung[],
+  maps: TeambildungMaps
+): EnrichedTeambildung[] {
+  return teambildung.map(r => ({
+    ...r,
+    teammitgliederName: resolveDisplay(r.fields.teammitglieder, maps.teilnehmerregistrierungMap, 'vorname', 'nachname'),
+    teamleiterName: resolveDisplay(r.fields.teamleiter, maps.teilnehmerregistrierungMap, 'vorname', 'nachname'),
+  }));
+}
+
+interface ProjektregistrierungMaps {
+  teambildungMap: Map<string, Teambildung>;
+}
+
+export function enrichProjektregistrierung(
+  projektregistrierung: Projektregistrierung[],
+  maps: ProjektregistrierungMaps
+): EnrichedProjektregistrierung[] {
+  return projektregistrierung.map(r => ({
+    ...r,
+    team_auswahlName: resolveDisplay(r.fields.team_auswahl, maps.teambildungMap, 'teamname'),
+  }));
+}
+
+interface ProjektdefinitionMaps {
+  teambildungMap: Map<string, Teambildung>;
+}
+
+export function enrichProjektdefinition(
+  projektdefinition: Projektdefinition[],
+  maps: ProjektdefinitionMaps
+): EnrichedProjektdefinition[] {
+  return projektdefinition.map(r => ({
+    ...r,
+    teamName: resolveDisplay(r.fields.team, maps.teambildungMap, 'teamname'),
+  }));
+}
+
+interface ProjektabgabeMaps {
+  projektdefinitionMap: Map<string, Projektdefinition>;
+}
+
+export function enrichProjektabgabe(
+  projektabgabe: Projektabgabe[],
+  maps: ProjektabgabeMaps
+): EnrichedProjektabgabe[] {
+  return projektabgabe.map(r => ({
+    ...r,
+    projektName: resolveDisplay(r.fields.projekt, maps.projektdefinitionMap, 'problem_beschreibung'),
+  }));
+}
+
+interface PitchPraesentationMaps {
+  projektdefinitionMap: Map<string, Projektdefinition>;
+}
+
+export function enrichPitchPraesentation(
+  pitchPraesentation: PitchPraesentation[],
+  maps: PitchPraesentationMaps
+): EnrichedPitchPraesentation[] {
+  return pitchPraesentation.map(r => ({
+    ...r,
+    projekt_pitchName: resolveDisplay(r.fields.projekt_pitch, maps.projektdefinitionMap, 'problem_beschreibung'),
+  }));
+}
+
+```
+
+## src/lib/formatters.ts
+```
+import { format, parseISO } from 'date-fns';
+import { de } from 'date-fns/locale';
+
+export function formatDate(s: string | undefined) {
+  if (!s) return '—';
+  try { return format(parseISO(s), 'dd.MM.yyyy', { locale: de }); } catch { return s; }
+}
+
+export function formatCurrency(v: number | undefined) {
+  if (v == null) return '—';
+  return new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR' }).format(v);
+}
+```
+
+## src/lib/ai.ts
+```
+const AI_ENDPOINT = "https://my.living-apps.de/litellm/v1/chat/completions";
+const AI_MODEL = "default";
+
+export type ChatMessage = {
+  role: "system" | "user" | "assistant";
+  content: string | Array<{ type: string; [key: string]: unknown }>;
+};
+
+type CompletionOptions = {
+  temperature?: number;
+  max_tokens?: number;
+  top_p?: number;
+  stop?: string[];
+  response_format?: { type: string };
+};
+
+export async function chatCompletion(
+  messages: ChatMessage[],
+  options: CompletionOptions = {}
+): Promise<string> {
+  const res = await fetch(AI_ENDPOINT, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify({ model: AI_MODEL, messages, ...options }),
+  });
+  if (!res.ok) {
+    const body = await res.text();
+    throw new Error(`AI API ${res.status}: ${body}`);
+  }
+  const data = await res.json();
+  return data.choices[0].message.content;
+}
+
+export async function safeJsonCompletion<T = unknown>(
+  messages: ChatMessage[],
+  options: CompletionOptions = {}
+): Promise<T> {
+  const raw = await chatCompletion(messages, options);
+  const match = raw.match(/\{[\s\S]*\}|\[[\s\S]*\]/);
+  if (!match) throw new Error(`Expected JSON but got: ${raw.slice(0, 200)}`);
+  return JSON.parse(match[0]);
+}
+
+export async function withRetry<T>(fn: () => Promise<T>, maxAttempts = 3): Promise<T> {
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    try {
+      return await fn();
+    } catch (err) {
+      if (attempt === maxAttempts) throw err;
+      await new Promise((r) => setTimeout(r, 1000 * attempt));
+    }
+  }
+  throw new Error("unreachable");
+}
+
+// --- File encoding helpers ---
+
+export function fileToDataUri(file: File): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(reader.result as string);
+    reader.onerror = () => reject(new Error("Failed to read file"));
+    reader.readAsDataURL(file);
+  });
+}
+
+export async function urlToDataUri(url: string): Promise<string> {
+  const res = await fetch(url);
+  const blob = await res.blob();
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(reader.result as string);
+    reader.onerror = () => reject(new Error("Failed to encode file"));
+    reader.readAsDataURL(blob);
+  });
+}
+
+// --- High-level AI features ---
+
+export async function classify(
+  text: string,
+  categories: string[]
+): Promise<{ category: string; confidence: number }> {
+  return safeJsonCompletion([
+    {
+      role: "system",
+      content: [
+        "You are a classifier. Respond ONLY with valid JSON, nothing else.",
+        'Output format: {"category": "<one of the allowed categories>", "confidence": <0-1>}',
+        `Allowed categories: ${JSON.stringify(categories)}`,
+      ].join("\n"),
+    },
+    { role: "user", content: text },
+  ], { temperature: 0 });
+}
+
+export async function extract<T = Record<string, unknown>>(
+  text: string,
+  schemaDescription: string
+): Promise<T> {
+  return safeJsonCompletion([
+    {
+      role: "system",
+      content: [
+        "You are a data extraction engine. Respond ONLY with valid JSON matching the requested schema.",
+        "If a field cannot be determined from the input, use null.",
+        `Schema:\n${schemaDescription}`,
+      ].join("\n"),
+    },
+    { role: "user", content: text },
+  ], { temperature: 0 });
+}
+
+export async function summarize(
+  text: string,
+  options: { maxSentences?: number; language?: string } = {}
+): Promise<string> {
+  const { maxSentences = 3, language } = options;
+  const instructions = [
+    `Summarize the following text in at most ${maxSentences} sentences.`,
+    "Be concise and preserve key facts.",
+  ];
+  if (language) instructions.push(`Write the summary in ${language}.`);
+  return chatCompletion([
+    { role: "system", content: instructions.join(" ") },
+    { role: "user", content: text },
+  ]);
+}
+
+export async function translate(
+  text: string,
+  targetLanguage: string,
+  sourceLanguage?: string
+): Promise<string> {
+  const from = sourceLanguage ? ` from ${sourceLanguage}` : "";
+  return chatCompletion([
+    {
+      role: "system",
+      content: `Translate the following text${from} to ${targetLanguage}. Output ONLY the translation, nothing else.`,
+    },
+    { role: "user", content: text },
+  ]);
+}
+
+export async function analyzeImage(imageDataUri: string, prompt: string): Promise<string> {
+  return chatCompletion([
+    {
+      role: "user",
+      content: [
+        { type: "text", text: prompt },
+        { type: "image_url", image_url: { url: imageDataUri } },
+      ],
+    },
+  ]);
+}
+
+export async function analyzeDocument(fileDataUri: string, prompt: string): Promise<string> {
+  return chatCompletion([
+    {
+      role: "user",
+      content: [
+        { type: "text", text: prompt },
+        { type: "file", file: { file_data: fileDataUri } },
+      ],
+    },
+  ]);
+}
+
+export async function extractFromPhoto<T = Record<string, unknown>>(
+  imageDataUri: string,
+  schemaDescription: string
+): Promise<T> {
+  return safeJsonCompletion([
+    {
+      role: "system",
+      content: [
+        "Extract structured data from the provided image.",
+        "Respond ONLY with valid JSON matching the schema.",
+        "Use null for any field that cannot be determined.",
+        `Schema:\n${schemaDescription}`,
+      ].join("\n"),
+    },
+    {
+      role: "user",
+      content: [
+        { type: "text", text: "Extract the data from this image." },
+        { type: "image_url", image_url: { url: imageDataUri } },
+      ],
+    },
+  ]);
+}
+
+```
+
+## src/lib/chat-context.ts
+```
+export const CHAT_SYSTEM_PROMPT = `Du bist ein hilfreicher Assistent für diese App.\n\nDie App verwaltet folgende Daten:\n- Kurzregistrierung: Nachname, E-Mail-Adresse, Vorname\n- Teilnehmerregistrierung: Vorname, Nachname, E-Mail-Adresse, Telefonnummer, Studiengang, Fachsemester (Zahl), Matrikelnummer, Vorerfahrung mit Projektarbeit, Gruppe, Gruppenzusammensetzung, Ich bin noch aktiv, Thema, Abgegeben, Studienarbeit, Präsentation, Link zum MVP, Zusatzdatei 1, Zusatzdatei 2, Anmerkungen, Zusätzliche Anmerkungen\n- Teambildung: Teamname, Teammitglieder (→ Teilnehmerregistrierung), Teamleiter (→ Teilnehmerregistrierung), Team-Kontakt E-Mail\n- Projektregistrierung: Problembereich, Konkretes Problem, Eure Lösung, Zielgruppe, Mein Team (→ Teambildung)\n- Projektdefinition: Team (→ Teambildung), Problembereich, Spezifisches Problem, Lösungsansatz, Zielgruppe, Marketingkonzept, Preismodell, Business Model Canvas\n- Projektabgabe: Projekt (→ Projektdefinition), Abgabedatum (Datum), Projektdokumentation, Präsentationsfolien, Finales Business Model Canvas, Zusätzliche Materialien, Kurze Projektzusammenfassung, Lessons Learned\n- Pitch-Präsentation: Projekt (→ Projektdefinition), Pitch-Termin (Datum), Präsentationsdauer (Minuten) (Zahl), Pitch-Folien, Demo-Material, Innovation, Umsetzbarkeit, Präsentationsqualität, Feedback\n\nDu kannst:\n- Fragen zur App und den Daten beantworten\n- Hochgeladene Bilder und Dokumente analysieren\n- Texte zusammenfassen oder übersetzen\n- Bei der Dateneingabe helfen\n\nAntworte kurz und präzise. Verwende die gleiche Sprache wie der Nutzer.`;
+
+```
+
+## src/config/ai-features.ts
+```
+/**
+ * AI feature toggles per entity.
+ * Set to true to show "Foto scannen" button in the create/edit dialog.
+ * The agent can change these values — all other AI files are pre-generated.
+ */
+
+export const AI_PHOTO_SCAN: Record<string, boolean> = {
+  Kurzregistrierung: true,
+  Teilnehmerregistrierung: true,
+  Teambildung: true,
+  Projektregistrierung: true,
+  Projektdefinition: true,
+  Projektabgabe: true,
+  PitchPraesentation: true,
+};
+```

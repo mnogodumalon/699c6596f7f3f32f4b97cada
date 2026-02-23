@@ -1,0 +1,681 @@
+2026-02-23T14:35:39.589Z [ERROR] Failed to save config with lock: Error: ENOENT: no such file or directory, lstat '/home/user/app/.claude.json'
+2026-02-23T14:35:39.590Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857339590
+2026-02-23T14:35:39.590Z [DEBUG] Setting permissions for new file: 600
+2026-02-23T14:35:39.591Z [DEBUG] Temp file written successfully, size: 50 bytes
+2026-02-23T14:35:39.591Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857339590 to /home/user/app/.claude.json
+2026-02-23T14:35:39.591Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:39.591Z [DEBUG] [init] configureGlobalMTLS starting
+2026-02-23T14:35:39.591Z [DEBUG] [init] configureGlobalMTLS complete
+2026-02-23T14:35:39.592Z [DEBUG] [init] configureGlobalAgents starting
+2026-02-23T14:35:39.592Z [DEBUG] [init] configureGlobalAgents complete
+2026-02-23T14:35:39.594Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857339594
+2026-02-23T14:35:39.594Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:39.595Z [DEBUG] Temp file written successfully, size: 130 bytes
+2026-02-23T14:35:39.595Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:39.595Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857339594 to /home/user/app/.claude.json
+2026-02-23T14:35:39.595Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:39.597Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857339597
+2026-02-23T14:35:39.597Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:39.598Z [DEBUG] Temp file written successfully, size: 167 bytes
+2026-02-23T14:35:39.598Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:39.598Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857339597 to /home/user/app/.claude.json
+2026-02-23T14:35:39.598Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:39.599Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857339599
+2026-02-23T14:35:39.599Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:39.599Z [DEBUG] Temp file written successfully, size: 202 bytes
+2026-02-23T14:35:39.599Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:39.599Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857339599 to /home/user/app/.claude.json
+2026-02-23T14:35:39.599Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:39.600Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857339600
+2026-02-23T14:35:39.600Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:39.600Z [DEBUG] Temp file written successfully, size: 238 bytes
+2026-02-23T14:35:39.600Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:39.600Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857339600 to /home/user/app/.claude.json
+2026-02-23T14:35:39.601Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:39.602Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857339602
+2026-02-23T14:35:39.602Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:39.602Z [DEBUG] Temp file written successfully, size: 275 bytes
+2026-02-23T14:35:39.602Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:39.602Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857339602 to /home/user/app/.claude.json
+2026-02-23T14:35:39.602Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:39.618Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-02-23T14:35:39.631Z [DEBUG] [ToolSearch:optimistic] mode=tst-auto, ENABLE_TOOL_SEARCH=undefined, result=true
+2026-02-23T14:35:39.632Z [DEBUG] [STARTUP] Running setup()...
+2026-02-23T14:35:39.632Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-02-23T14:35:39.637Z [DEBUG] [claudeai-mcp] Checking gate (cached)...
+2026-02-23T14:35:39.637Z [DEBUG] [claudeai-mcp] Gate returned: false
+2026-02-23T14:35:39.637Z [DEBUG] [claudeai-mcp] Disabled via gate
+2026-02-23T14:35:39.638Z [DEBUG] Loading skills from: managed=/etc/claude-code/.claude/skills, user=/home/user/app/.claude/skills, project=[]
+2026-02-23T14:35:39.643Z [ERROR] Error: Error: ENOENT: no such file or directory, open '/home/user/app/.claude/remote-settings.json'
+    at openSync (unknown)
+    at <anonymous> (/$bunfs/root/claude:12:947)
+    at tJ (/$bunfs/root/claude:11:49132)
+    at readSync (/$bunfs/root/claude:12:875)
+    at eJ (/$bunfs/root/claude:6110:113)
+    at $J (/$bunfs/root/claude:6112:226)
+    at e$A (/$bunfs/root/claude:175:25568)
+    at yD$ (/$bunfs/root/claude:175:25731)
+    at y_0 (/$bunfs/root/claude:176:1202)
+    at ZAH (/$bunfs/root/claude:176:2080)
+2026-02-23T14:35:39.643Z [ERROR] Error: Error: ENOENT: no such file or directory, open '/home/user/app/.claude/remote-settings.json'
+    at openSync (unknown)
+    at <anonymous> (/$bunfs/root/claude:12:947)
+    at tJ (/$bunfs/root/claude:11:49132)
+    at readSync (/$bunfs/root/claude:12:875)
+    at eJ (/$bunfs/root/claude:6110:113)
+    at $J (/$bunfs/root/claude:6112:226)
+    at e$A (/$bunfs/root/claude:175:25568)
+    at yD$ (/$bunfs/root/claude:175:25731)
+    at y_0 (/$bunfs/root/claude:176:1202)
+    at ZAH (/$bunfs/root/claude:176:2080)
+2026-02-23T14:35:39.643Z [ERROR] Error: Error: ENOENT: no such file or directory, open '/home/user/app/.claude/remote-settings.json'
+    at openSync (unknown)
+    at <anonymous> (/$bunfs/root/claude:12:947)
+    at tJ (/$bunfs/root/claude:11:49132)
+    at readSync (/$bunfs/root/claude:12:875)
+    at eJ (/$bunfs/root/claude:6110:113)
+    at $J (/$bunfs/root/claude:6112:226)
+    at e$A (/$bunfs/root/claude:175:25568)
+    at wPA (/$bunfs/root/claude:1861:20822)
+    at yID (/$bunfs/root/claude:1861:21727)
+    at <anonymous> (/$bunfs/root/claude:7467:510)
+2026-02-23T14:35:39.643Z [ERROR] Error: Error: ENOENT: no such file or directory, open '/home/user/app/.claude/remote-settings.json'
+    at openSync (unknown)
+    at <anonymous> (/$bunfs/root/claude:12:947)
+    at tJ (/$bunfs/root/claude:11:49132)
+    at readSync (/$bunfs/root/claude:12:875)
+    at eJ (/$bunfs/root/claude:6110:113)
+    at $J (/$bunfs/root/claude:6112:226)
+    at e$A (/$bunfs/root/claude:175:25568)
+    at yD$ (/$bunfs/root/claude:175:25731)
+    at ZI (/$bunfs/root/claude:175:27468)
+    at fTH (/$bunfs/root/claude:316:1160)
+2026-02-23T14:35:39.643Z [ERROR] Error: Error: ENOENT: no such file or directory, open '/home/user/app/.claude/remote-settings.json'
+    at openSync (unknown)
+    at <anonymous> (/$bunfs/root/claude:12:947)
+    at tJ (/$bunfs/root/claude:11:49132)
+    at readSync (/$bunfs/root/claude:12:875)
+    at eJ (/$bunfs/root/claude:6110:113)
+    at $J (/$bunfs/root/claude:6112:226)
+    at e$A (/$bunfs/root/claude:175:25568)
+    at yD$ (/$bunfs/root/claude:175:25731)
+    at ZI (/$bunfs/root/claude:175:27468)
+    at BTH (/$bunfs/root/claude:316:1765)
+2026-02-23T14:35:39.643Z [ERROR] Error: Error: ENOENT: no such file or directory, open '/home/user/app/.claude/remote-settings.json'
+    at openSync (unknown)
+    at <anonymous> (/$bunfs/root/claude:12:947)
+    at tJ (/$bunfs/root/claude:11:49132)
+    at readSync (/$bunfs/root/claude:12:875)
+    at eJ (/$bunfs/root/claude:6110:113)
+    at $J (/$bunfs/root/claude:6112:226)
+    at e$A (/$bunfs/root/claude:175:25568)
+    at yD$ (/$bunfs/root/claude:175:25731)
+    at ZI (/$bunfs/root/claude:175:27468)
+    at y5A (/$bunfs/root/claude:886:34317)
+    at async <anonymous> (/$bunfs/root/claude:7491:2216)
+2026-02-23T14:35:39.643Z [DEBUG] Error log sink initialized
+2026-02-23T14:35:39.645Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-02-23T14:35:39.645Z [DEBUG] Total plugin skills loaded: 0
+2026-02-23T14:35:39.645Z [DEBUG] Total plugin commands loaded: 0
+2026-02-23T14:35:39.649Z [DEBUG] [STARTUP] setup() completed in 17ms
+2026-02-23T14:35:39.649Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-02-23T14:35:39.650Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-02-23T14:35:39.652Z [DEBUG] Total plugin agents loaded: 0
+2026-02-23T14:35:39.652Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, additional: 0, legacy commands: 0)
+2026-02-23T14:35:39.654Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills, 2 bundled skills
+2026-02-23T14:35:39.656Z [DEBUG] [STARTUP] Commands and agents loaded in 7ms
+2026-02-23T14:35:39.656Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-02-23T14:35:39.656Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-02-23T14:35:39.656Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-02-23T14:35:39.660Z [DEBUG] Total LSP servers loaded: 0
+2026-02-23T14:35:39.660Z [DEBUG] [STARTUP] MCP configs loaded in 42ms
+2026-02-23T14:35:39.660Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-02-23T14:35:39.660Z [DEBUG] LSP manager initialized with 0 servers
+2026-02-23T14:35:39.660Z [DEBUG] LSP server manager initialized successfully
+2026-02-23T14:35:39.660Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-02-23T14:35:39.726Z [ERROR] Error: Error: ENOENT: no such file or directory, open '/home/user/app/.claude/remote-settings.json'
+    at openSync (unknown)
+    at <anonymous> (/$bunfs/root/claude:12:947)
+    at tJ (/$bunfs/root/claude:11:49132)
+    at readSync (/$bunfs/root/claude:12:875)
+    at eJ (/$bunfs/root/claude:6110:113)
+    at $J (/$bunfs/root/claude:6112:226)
+    at e$A (/$bunfs/root/claude:175:25568)
+    at yD$ (/$bunfs/root/claude:175:25731)
+    at ZI (/$bunfs/root/claude:175:27468)
+    at lj1 (/$bunfs/root/claude:7462:281)
+2026-02-23T14:35:39.727Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-02-23T14:35:39.727Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-02-23T14:35:39.729Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:35:40.767Z [DEBUG] Writing to temp file: /home/user/app/.claude/todos/531b9510-6cbb-4848-9c90-1a46b6cf061c-agent-531b9510-6cbb-4848-9c90-1a46b6cf061c.json.tmp.484.1771857340767
+2026-02-23T14:35:40.768Z [DEBUG] Temp file written successfully, size: 2 bytes
+2026-02-23T14:35:40.768Z [DEBUG] Renaming /home/user/app/.claude/todos/531b9510-6cbb-4848-9c90-1a46b6cf061c-agent-531b9510-6cbb-4848-9c90-1a46b6cf061c.json.tmp.484.1771857340767 to /home/user/app/.claude/todos/531b9510-6cbb-4848-9c90-1a46b6cf061c-agent-531b9510-6cbb-4848-9c90-1a46b6cf061c.json
+2026-02-23T14:35:40.768Z [DEBUG] File /home/user/app/.claude/todos/531b9510-6cbb-4848-9c90-1a46b6cf061c-agent-531b9510-6cbb-4848-9c90-1a46b6cf061c.json written atomically
+2026-02-23T14:35:40.769Z [ERROR] "Error: Error: ENOENT: no such file or directory, open '/home/user/app/.claude/remote-settings.json'\n    at openSync (unknown)\n    at <anonymous> (/$bunfs/root/claude:12:947)\n    at tJ (/$bunfs/root/claude:11:49132)\n    at readSync (/$bunfs/root/claude:12:875)\n    at eJ (/$bunfs/root/claude:6110:113)\n    at $J (/$bunfs/root/claude:6112:226)\n    at e$A (/$bunfs/root/claude:175:25568)\n    at yD$ (/$bunfs/root/claude:175:25731)\n    at ZI (/$bunfs/root/claude:175:27468)\n    at dg (/$bunfs/root/claude:886:34433)"
+2026-02-23T14:35:40.864Z [ERROR] "Error: Error: ENOENT: no such file or directory, open '/home/user/app/.claude/remote-settings.json'\n    at openSync (unknown)\n    at <anonymous> (/$bunfs/root/claude:12:947)\n    at tJ (/$bunfs/root/claude:11:49132)\n    at readSync (/$bunfs/root/claude:12:875)\n    at eJ (/$bunfs/root/claude:6110:113)\n    at $J (/$bunfs/root/claude:6112:226)\n    at e$A (/$bunfs/root/claude:175:25568)\n    at yD$ (/$bunfs/root/claude:175:25731)\n    at ZI (/$bunfs/root/claude:175:27468)\n    at dg (/$bunfs/root/claude:886:34433)\n    at async LS1 (/$bunfs/root/claude:6378:1896)\n    at async MMB (/$bunfs/root/claude:6361:813)"
+2026-02-23T14:35:40.864Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2026-02-23T14:35:40.864Z [DEBUG] Found 0 hook matchers in settings
+2026-02-23T14:35:40.864Z [DEBUG] Matched 0 unique hooks for query "startup" (0 before deduplication)
+2026-02-23T14:35:40.865Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:35:40.865Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:35:40.870Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:35:40.878Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340878
+2026-02-23T14:35:40.878Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.878Z [DEBUG] Temp file written successfully, size: 347 bytes
+2026-02-23T14:35:40.878Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.878Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340878 to /home/user/app/.claude.json
+2026-02-23T14:35:40.878Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.879Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340879
+2026-02-23T14:35:40.879Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.880Z [DEBUG] Temp file written successfully, size: 375 bytes
+2026-02-23T14:35:40.880Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.880Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340879 to /home/user/app/.claude.json
+2026-02-23T14:35:40.880Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.881Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340881
+2026-02-23T14:35:40.881Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.881Z [DEBUG] Temp file written successfully, size: 427 bytes
+2026-02-23T14:35:40.881Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.881Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340881 to /home/user/app/.claude.json
+2026-02-23T14:35:40.881Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.882Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340882
+2026-02-23T14:35:40.882Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.883Z [DEBUG] Temp file written successfully, size: 567 bytes
+2026-02-23T14:35:40.883Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.883Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340882 to /home/user/app/.claude.json
+2026-02-23T14:35:40.883Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.883Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340883
+2026-02-23T14:35:40.883Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.884Z [DEBUG] Temp file written successfully, size: 610 bytes
+2026-02-23T14:35:40.884Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.884Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340883 to /home/user/app/.claude.json
+2026-02-23T14:35:40.884Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.884Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340884
+2026-02-23T14:35:40.884Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.885Z [DEBUG] Temp file written successfully, size: 649 bytes
+2026-02-23T14:35:40.885Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.885Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340884 to /home/user/app/.claude.json
+2026-02-23T14:35:40.885Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.885Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340885
+2026-02-23T14:35:40.885Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.886Z [DEBUG] Temp file written successfully, size: 688 bytes
+2026-02-23T14:35:40.886Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.886Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340885 to /home/user/app/.claude.json
+2026-02-23T14:35:40.886Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.887Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340887
+2026-02-23T14:35:40.887Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.887Z [DEBUG] Temp file written successfully, size: 726 bytes
+2026-02-23T14:35:40.887Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.887Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340887 to /home/user/app/.claude.json
+2026-02-23T14:35:40.887Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.888Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340888
+2026-02-23T14:35:40.888Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.888Z [DEBUG] Temp file written successfully, size: 758 bytes
+2026-02-23T14:35:40.888Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.888Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340888 to /home/user/app/.claude.json
+2026-02-23T14:35:40.888Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.889Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340889
+2026-02-23T14:35:40.889Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.889Z [DEBUG] Temp file written successfully, size: 788 bytes
+2026-02-23T14:35:40.889Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.889Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340889 to /home/user/app/.claude.json
+2026-02-23T14:35:40.889Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.890Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340890
+2026-02-23T14:35:40.890Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.890Z [DEBUG] Temp file written successfully, size: 821 bytes
+2026-02-23T14:35:40.890Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.890Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340890 to /home/user/app/.claude.json
+2026-02-23T14:35:40.890Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.891Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340891
+2026-02-23T14:35:40.891Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.891Z [DEBUG] Temp file written successfully, size: 873 bytes
+2026-02-23T14:35:40.891Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.891Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340891 to /home/user/app/.claude.json
+2026-02-23T14:35:40.892Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.892Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340892
+2026-02-23T14:35:40.892Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.893Z [DEBUG] Temp file written successfully, size: 909 bytes
+2026-02-23T14:35:40.893Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.893Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340892 to /home/user/app/.claude.json
+2026-02-23T14:35:40.893Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.893Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340893
+2026-02-23T14:35:40.893Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.894Z [DEBUG] Temp file written successfully, size: 939 bytes
+2026-02-23T14:35:40.894Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.894Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340893 to /home/user/app/.claude.json
+2026-02-23T14:35:40.894Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.894Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340894
+2026-02-23T14:35:40.894Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.895Z [DEBUG] Temp file written successfully, size: 963 bytes
+2026-02-23T14:35:40.895Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.895Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340894 to /home/user/app/.claude.json
+2026-02-23T14:35:40.895Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.896Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340896
+2026-02-23T14:35:40.896Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.896Z [DEBUG] Temp file written successfully, size: 999 bytes
+2026-02-23T14:35:40.896Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.896Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340896 to /home/user/app/.claude.json
+2026-02-23T14:35:40.896Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.897Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340897
+2026-02-23T14:35:40.897Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.897Z [DEBUG] Temp file written successfully, size: 1031 bytes
+2026-02-23T14:35:40.897Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.897Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340897 to /home/user/app/.claude.json
+2026-02-23T14:35:40.898Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.898Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340898
+2026-02-23T14:35:40.898Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.899Z [DEBUG] Temp file written successfully, size: 1066 bytes
+2026-02-23T14:35:40.899Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.899Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340898 to /home/user/app/.claude.json
+2026-02-23T14:35:40.899Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.899Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340899
+2026-02-23T14:35:40.899Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.900Z [DEBUG] Temp file written successfully, size: 1098 bytes
+2026-02-23T14:35:40.900Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.900Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340899 to /home/user/app/.claude.json
+2026-02-23T14:35:40.900Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.901Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340901
+2026-02-23T14:35:40.901Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.902Z [DEBUG] Temp file written successfully, size: 1144 bytes
+2026-02-23T14:35:40.902Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.902Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340901 to /home/user/app/.claude.json
+2026-02-23T14:35:40.902Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.902Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340902
+2026-02-23T14:35:40.902Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.903Z [DEBUG] Temp file written successfully, size: 1186 bytes
+2026-02-23T14:35:40.903Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.903Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340902 to /home/user/app/.claude.json
+2026-02-23T14:35:40.903Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.904Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340904
+2026-02-23T14:35:40.904Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.904Z [DEBUG] Temp file written successfully, size: 1231 bytes
+2026-02-23T14:35:40.904Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.904Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340904 to /home/user/app/.claude.json
+2026-02-23T14:35:40.904Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.905Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340905
+2026-02-23T14:35:40.905Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.906Z [DEBUG] Temp file written successfully, size: 1275 bytes
+2026-02-23T14:35:40.906Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.906Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340905 to /home/user/app/.claude.json
+2026-02-23T14:35:40.906Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.916Z [DEBUG] Policy limits: Fetched successfully
+2026-02-23T14:35:40.916Z [DEBUG] Remote settings: No settings found (404)
+2026-02-23T14:35:40.916Z [DEBUG] Programmatic settings change notification for policySettings
+2026-02-23T14:35:40.916Z [DEBUG] Plugin hooks: reloading due to policySettings change
+2026-02-23T14:35:40.916Z [DEBUG] Settings changed from policySettings, updating app state
+2026-02-23T14:35:40.917Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-02-23T14:35:40.917Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-02-23T14:35:40.928Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-02-23T14:35:40.931Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857340931
+2026-02-23T14:35:40.931Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:40.931Z [DEBUG] Temp file written successfully, size: 1308 bytes
+2026-02-23T14:35:40.931Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:40.931Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857340931 to /home/user/app/.claude.json
+2026-02-23T14:35:40.931Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:40.932Z [DEBUG] Org penguin mode: enabled
+2026-02-23T14:35:40.932Z [DEBUG] Watching for changes in skill/command directories: /home/user/app/.claude/skills, /home/user/app/.claude/skills...
+2026-02-23T14:35:40.995Z [DEBUG] Total plugin output styles loaded: 0
+2026-02-23T14:35:40.996Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:35:41.016Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857341016
+2026-02-23T14:35:41.016Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:41.016Z [DEBUG] Temp file written successfully, size: 1343 bytes
+2026-02-23T14:35:41.016Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:41.016Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857341016 to /home/user/app/.claude.json
+2026-02-23T14:35:41.016Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:41.018Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857341018
+2026-02-23T14:35:41.018Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:41.018Z [DEBUG] Temp file written successfully, size: 1420 bytes
+2026-02-23T14:35:41.018Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:41.018Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857341018 to /home/user/app/.claude.json
+2026-02-23T14:35:41.018Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:41.021Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857341021
+2026-02-23T14:35:41.021Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:41.022Z [DEBUG] Temp file written successfully, size: 1451 bytes
+2026-02-23T14:35:41.022Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:41.022Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857341021 to /home/user/app/.claude.json
+2026-02-23T14:35:41.022Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:41.023Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857341023
+2026-02-23T14:35:41.023Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:41.024Z [DEBUG] Temp file written successfully, size: 1498 bytes
+2026-02-23T14:35:41.024Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:41.024Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857341023 to /home/user/app/.claude.json
+2026-02-23T14:35:41.024Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:41.025Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-23T14:35:41.025Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-23T14:35:41.026Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-23T14:35:41.026Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-23T14:35:41.028Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857341028
+2026-02-23T14:35:41.028Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:41.029Z [DEBUG] Temp file written successfully, size: 1536 bytes
+2026-02-23T14:35:41.029Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:41.029Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857341028 to /home/user/app/.claude.json
+2026-02-23T14:35:41.029Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:41.030Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2026-02-23T14:35:41.030Z [DEBUG] Found 0 hook matchers in settings
+2026-02-23T14:35:41.030Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-02-23T14:35:41.032Z [DEBUG] autocompact: tokens=71 threshold=167000 effectiveWindow=180000
+2026-02-23T14:35:41.032Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857341032
+2026-02-23T14:35:41.032Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:41.033Z [DEBUG] Temp file written successfully, size: 1574 bytes
+2026-02-23T14:35:41.033Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:41.033Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857341032 to /home/user/app/.claude.json
+2026-02-23T14:35:41.033Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:41.034Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857341034
+2026-02-23T14:35:41.034Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:41.035Z [DEBUG] Temp file written successfully, size: 1619 bytes
+2026-02-23T14:35:41.035Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:41.035Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857341034 to /home/user/app/.claude.json
+2026-02-23T14:35:41.035Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:41.039Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857341039
+2026-02-23T14:35:41.039Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:41.039Z [DEBUG] Temp file written successfully, size: 1686 bytes
+2026-02-23T14:35:41.039Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:41.039Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857341039 to /home/user/app/.claude.json
+2026-02-23T14:35:41.039Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:41.041Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.37.3a3; cc_entrypoint=sdk-py; cch=00000;
+2026-02-23T14:35:41.042Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:35:41.042Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:35:41.043Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857341043
+2026-02-23T14:35:41.043Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:41.044Z [DEBUG] Temp file written successfully, size: 1725 bytes
+2026-02-23T14:35:41.044Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:41.044Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857341043 to /home/user/app/.claude.json
+2026-02-23T14:35:41.044Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:41.045Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:35:41.045Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:35:41.045Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:35:41.046Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857341046
+2026-02-23T14:35:41.046Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:35:41.046Z [DEBUG] Temp file written successfully, size: 1753 bytes
+2026-02-23T14:35:41.046Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:35:41.046Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857341046 to /home/user/app/.claude.json
+2026-02-23T14:35:41.046Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:35:41.890Z [DEBUG] Stream started - received first chunk
+2026-02-23T14:35:43.656Z [DEBUG] executePreToolHooks called for tool: Read
+2026-02-23T14:35:43.657Z [DEBUG] executePreToolHooks called for tool: Read
+2026-02-23T14:35:43.657Z [DEBUG] executePreToolHooks called for tool: Read
+2026-02-23T14:35:43.657Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-02-23T14:35:43.657Z [DEBUG] Found 0 hook matchers in settings
+2026-02-23T14:35:43.657Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-23T14:35:43.657Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-02-23T14:35:43.657Z [DEBUG] Found 0 hook matchers in settings
+2026-02-23T14:35:43.657Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-23T14:35:43.657Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-02-23T14:35:43.657Z [DEBUG] Found 0 hook matchers in settings
+2026-02-23T14:35:43.657Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-23T14:35:43.661Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:35:43.661Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:35:43.661Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:35:43.661Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:35:43.662Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:35:43.662Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:35:43.664Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-02-23T14:35:43.664Z [DEBUG] Found 5 hook matchers in settings
+2026-02-23T14:35:43.664Z [DEBUG] Matched 1 unique hooks for query "Read" (1 before deduplication)
+2026-02-23T14:35:43.826Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-02-23T14:35:43.826Z [DEBUG] Found 5 hook matchers in settings
+2026-02-23T14:35:43.826Z [DEBUG] Matched 1 unique hooks for query "Read" (1 before deduplication)
+2026-02-23T14:35:43.852Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-02-23T14:35:43.852Z [DEBUG] Found 5 hook matchers in settings
+2026-02-23T14:35:43.852Z [DEBUG] Matched 1 unique hooks for query "Read" (1 before deduplication)
+2026-02-23T14:35:43.854Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-23T14:35:43.854Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-23T14:35:43.854Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-23T14:35:43.854Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-23T14:35:43.855Z [DEBUG] autocompact: tokens=48533 threshold=167000 effectiveWindow=180000
+2026-02-23T14:35:43.862Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:35:43.862Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:35:43.863Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:35:43.863Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:35:43.863Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:35:46.717Z [DEBUG] Stream started - received first chunk
+2026-02-23T14:35:50.770Z [DEBUG] executePreToolHooks called for tool: Read
+2026-02-23T14:35:50.770Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-02-23T14:35:50.770Z [DEBUG] Found 0 hook matchers in settings
+2026-02-23T14:35:50.770Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-23T14:35:50.773Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-02-23T14:35:50.773Z [DEBUG] Found 5 hook matchers in settings
+2026-02-23T14:35:50.773Z [DEBUG] Matched 1 unique hooks for query "Read" (1 before deduplication)
+2026-02-23T14:35:50.804Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-23T14:35:50.804Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-23T14:35:50.804Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-23T14:35:50.804Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-23T14:35:50.804Z [DEBUG] autocompact: tokens=58419 threshold=167000 effectiveWindow=180000
+2026-02-23T14:35:50.808Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:35:50.808Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:35:50.808Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:35:50.808Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:35:50.808Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:35:53.335Z [DEBUG] Stream started - received first chunk
+2026-02-23T14:35:56.082Z [DEBUG] Edit tool validation error: File has not been read yet. Read it first before writing to it.
+2026-02-23T14:35:56.211Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-23T14:35:56.211Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-23T14:35:56.212Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-23T14:35:56.212Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-23T14:35:56.213Z [DEBUG] autocompact: tokens=58974 threshold=167000 effectiveWindow=180000
+2026-02-23T14:35:56.218Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:35:56.218Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:35:56.219Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:35:56.219Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:35:56.219Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:35:57.252Z [DEBUG] Stream started - received first chunk
+2026-02-23T14:35:57.635Z [DEBUG] executePreToolHooks called for tool: Read
+2026-02-23T14:35:57.636Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-02-23T14:35:57.636Z [DEBUG] Found 0 hook matchers in settings
+2026-02-23T14:35:57.636Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-23T14:35:57.638Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-02-23T14:35:57.638Z [DEBUG] Found 5 hook matchers in settings
+2026-02-23T14:35:57.639Z [DEBUG] Matched 1 unique hooks for query "Read" (1 before deduplication)
+2026-02-23T14:35:57.653Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-23T14:35:57.653Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-23T14:35:57.653Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-23T14:35:57.653Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-23T14:35:57.654Z [DEBUG] autocompact: tokens=60352 threshold=167000 effectiveWindow=180000
+2026-02-23T14:35:57.657Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:35:57.657Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:35:57.658Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:35:57.658Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:35:57.658Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:36:00.805Z [DEBUG] Stream started - received first chunk
+2026-02-23T14:36:02.379Z [DEBUG] executePreToolHooks called for tool: Edit
+2026-02-23T14:36:02.379Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2026-02-23T14:36:02.379Z [DEBUG] Found 0 hook matchers in settings
+2026-02-23T14:36:02.379Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2026-02-23T14:36:02.382Z [DEBUG] Writing to temp file: /home/user/app/src/components/Layout.tsx.tmp.484.1771857362382
+2026-02-23T14:36:02.382Z [DEBUG] Preserving file permissions: 100644
+2026-02-23T14:36:02.383Z [DEBUG] Temp file written successfully, size: 4059 bytes
+2026-02-23T14:36:02.383Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:36:02.383Z [DEBUG] Renaming /home/user/app/src/components/Layout.tsx.tmp.484.1771857362382 to /home/user/app/src/components/Layout.tsx
+2026-02-23T14:36:02.383Z [DEBUG] File /home/user/app/src/components/Layout.tsx written atomically
+2026-02-23T14:36:02.384Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2026-02-23T14:36:02.384Z [DEBUG] Found 5 hook matchers in settings
+2026-02-23T14:36:02.384Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2026-02-23T14:36:02.387Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-23T14:36:02.387Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-23T14:36:02.387Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-23T14:36:02.387Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-23T14:36:02.388Z [DEBUG] autocompact: tokens=60946 threshold=167000 effectiveWindow=180000
+2026-02-23T14:36:02.392Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:36:02.392Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:36:02.392Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:36:02.392Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:36:02.392Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:36:03.215Z [DEBUG] Stream started - received first chunk
+2026-02-23T14:37:38.443Z [WARN] Streaming stall detected: 93.7s gap between events (stall #1)
+2026-02-23T14:37:39.596Z [DEBUG] executePreToolHooks called for tool: Write
+2026-02-23T14:37:39.597Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2026-02-23T14:37:39.597Z [DEBUG] Found 0 hook matchers in settings
+2026-02-23T14:37:39.597Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-02-23T14:37:39.599Z [DEBUG] Writing to temp file: /home/user/app/src/pages/DashboardOverview.tsx.tmp.484.1771857459599
+2026-02-23T14:37:39.599Z [DEBUG] Preserving file permissions: 100644
+2026-02-23T14:37:39.600Z [DEBUG] Temp file written successfully, size: 26471 bytes
+2026-02-23T14:37:39.600Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:37:39.600Z [DEBUG] Renaming /home/user/app/src/pages/DashboardOverview.tsx.tmp.484.1771857459599 to /home/user/app/src/pages/DashboardOverview.tsx
+2026-02-23T14:37:39.600Z [DEBUG] File /home/user/app/src/pages/DashboardOverview.tsx written atomically
+2026-02-23T14:37:39.619Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857459619
+2026-02-23T14:37:39.619Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:37:39.620Z [DEBUG] Temp file written successfully, size: 1797 bytes
+2026-02-23T14:37:39.620Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:37:39.620Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857459619 to /home/user/app/.claude.json
+2026-02-23T14:37:39.620Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:37:39.620Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2026-02-23T14:37:39.620Z [DEBUG] Found 5 hook matchers in settings
+2026-02-23T14:37:39.621Z [DEBUG] Matched 1 unique hooks for query "Write" (1 before deduplication)
+2026-02-23T14:37:39.624Z [WARN] Streaming completed with 1 stall(s), total stall time: 93.7s
+2026-02-23T14:37:39.625Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-23T14:37:39.625Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-23T14:37:39.625Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-23T14:37:39.625Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-23T14:37:39.627Z [DEBUG] autocompact: tokens=77317 threshold=167000 effectiveWindow=180000
+2026-02-23T14:37:39.634Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:37:39.634Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:37:39.634Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:37:39.634Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:37:39.635Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:37:43.880Z [DEBUG] Stream started - received first chunk
+2026-02-23T14:37:45.251Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-02-23T14:37:45.252Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-02-23T14:37:45.252Z [DEBUG] Found 0 hook matchers in settings
+2026-02-23T14:37:45.252Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-23T14:37:45.287Z [DEBUG] tree-sitter: loaded from embedded
+2026-02-23T14:37:45.307Z [DEBUG] Writing to temp file: /home/user/app/.claude.json.tmp.484.1771857465307
+2026-02-23T14:37:45.307Z [DEBUG] Preserving file permissions: 100600
+2026-02-23T14:37:45.308Z [DEBUG] Temp file written successfully, size: 1826 bytes
+2026-02-23T14:37:45.308Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:37:45.308Z [DEBUG] Renaming /home/user/app/.claude.json.tmp.484.1771857465307 to /home/user/app/.claude.json
+2026-02-23T14:37:45.308Z [DEBUG] File /home/user/app/.claude.json written atomically
+2026-02-23T14:37:45.309Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-02-23T14:37:45.309Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-02-23T14:37:45.310Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:37:45.310Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:37:45.312Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:37:45.312Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:37:45.312Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:37:45.315Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:37:45.315Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:37:45.315Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:37:45.315Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:37:45.316Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:37:59.760Z [ERROR] Error streaming, falling back to non-streaming mode: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011CYRArsJ1qBVTE9EHdm6ue"}
+2026-02-23T14:37:59.761Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:37:59.761Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:37:59.761Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:37:59.762Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:37:59.911Z [ERROR] Error streaming, falling back to non-streaming mode: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011CYRArsJkj52vYUsj14knm"}
+2026-02-23T14:37:59.911Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:37:59.911Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:37:59.911Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:37:59.911Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:38:14.757Z [ERROR] API error (attempt 1/11): 500 500 {"type":"error","error":{"type":"api_error","message":"Internal server error"},"request_id":"req_011CYRAsw2mmqJUp316oBGzK"}
+2026-02-23T14:38:14.757Z [ERROR] Error in API request: 500 {"type":"error","error":{"type":"api_error","message":"Internal server error"},"request_id":"req_011CYRAsw2mmqJUp316oBGzK"}
+2026-02-23T14:38:14.758Z [ERROR] "Error: Error: 500 {\"type\":\"error\",\"error\":{\"type\":\"api_error\",\"message\":\"Internal server error\"},\"request_id\":\"req_011CYRAsw2mmqJUp316oBGzK\"}\n    at generate (/$bunfs/root/claude:316:9040)\n    at makeRequest (/$bunfs/root/claude:333:5435)\n    at processTicksAndRejections (native:7:39)"
+2026-02-23T14:38:17.183Z [ERROR] API error (attempt 1/11): 500 500 {"type":"error","error":{"type":"api_error","message":"Internal server error"},"request_id":"req_011CYRAswgTfLnm1RhNUeaz9"}
+2026-02-23T14:38:17.183Z [ERROR] Error in API request: 500 {"type":"error","error":{"type":"api_error","message":"Internal server error"},"request_id":"req_011CYRAswgTfLnm1RhNUeaz9"}
+2026-02-23T14:38:17.183Z [ERROR] "Error: Error: 500 {\"type\":\"error\",\"error\":{\"type\":\"api_error\",\"message\":\"Internal server error\"},\"request_id\":\"req_011CYRAswgTfLnm1RhNUeaz9\"}\n    at generate (/$bunfs/root/claude:316:9040)\n    at makeRequest (/$bunfs/root/claude:333:5435)\n    at processTicksAndRejections (native:7:39)"
+2026-02-23T14:38:17.187Z [DEBUG] Creating shell snapshot for bash (/bin/bash)
+2026-02-23T14:38:17.187Z [DEBUG] Looking for shell config file: /home/user/app/.bashrc
+2026-02-23T14:38:17.187Z [DEBUG] Shell config file not found: /home/user/app/.bashrc, creating snapshot with Claude Code defaults only
+2026-02-23T14:38:17.187Z [DEBUG] Snapshots directory: /home/user/app/.claude/shell-snapshots
+2026-02-23T14:38:17.187Z [DEBUG] Creating snapshot at: /home/user/app/.claude/shell-snapshots/snapshot-bash-1771857497187-me81t7.sh
+2026-02-23T14:38:17.187Z [DEBUG] Shell binary exists: true
+2026-02-23T14:38:17.187Z [DEBUG] Execution timeout: 10000ms
+2026-02-23T14:38:17.195Z [DEBUG] Shell snapshot created successfully (392 bytes)
+2026-02-23T14:38:17.195Z [DEBUG] No session environment scripts found
+2026-02-23T14:38:24.976Z [DEBUG] Bash tool error (7790ms): Shell command failed
+2026-02-23T14:38:24.977Z [DEBUG] Getting matching hook commands for PostToolUseFailure with query: Bash
+2026-02-23T14:38:24.977Z [DEBUG] Found 0 hook matchers in settings
+2026-02-23T14:38:24.977Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-23T14:38:24.979Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-23T14:38:24.979Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-23T14:38:24.979Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-23T14:38:24.979Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-23T14:38:24.981Z [DEBUG] autocompact: tokens=80188 threshold=167000 effectiveWindow=180000
+2026-02-23T14:38:24.988Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:38:24.988Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:38:24.988Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:38:24.989Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:38:24.989Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:38:27.883Z [DEBUG] Stream started - received first chunk
+2026-02-23T14:38:29.534Z [DEBUG] executePreToolHooks called for tool: Edit
+2026-02-23T14:38:29.534Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2026-02-23T14:38:29.534Z [DEBUG] Found 0 hook matchers in settings
+2026-02-23T14:38:29.534Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2026-02-23T14:38:29.538Z [DEBUG] Writing to temp file: /home/user/app/src/pages/DashboardOverview.tsx.tmp.484.1771857509538
+2026-02-23T14:38:29.538Z [DEBUG] Preserving file permissions: 100644
+2026-02-23T14:38:29.540Z [DEBUG] Temp file written successfully, size: 26447 bytes
+2026-02-23T14:38:29.541Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:38:29.541Z [DEBUG] Renaming /home/user/app/src/pages/DashboardOverview.tsx.tmp.484.1771857509538 to /home/user/app/src/pages/DashboardOverview.tsx
+2026-02-23T14:38:29.541Z [DEBUG] File /home/user/app/src/pages/DashboardOverview.tsx written atomically
+2026-02-23T14:38:29.543Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2026-02-23T14:38:29.543Z [DEBUG] Found 5 hook matchers in settings
+2026-02-23T14:38:29.543Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2026-02-23T14:38:29.548Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-23T14:38:29.548Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-23T14:38:29.548Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-23T14:38:29.548Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-23T14:38:29.549Z [DEBUG] autocompact: tokens=80443 threshold=167000 effectiveWindow=180000
+2026-02-23T14:38:29.553Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:38:29.553Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:38:29.553Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:38:29.553Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:38:29.553Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:38:30.948Z [DEBUG] Stream started - received first chunk
+2026-02-23T14:38:32.198Z [DEBUG] executePreToolHooks called for tool: Edit
+2026-02-23T14:38:32.199Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2026-02-23T14:38:32.199Z [DEBUG] Found 0 hook matchers in settings
+2026-02-23T14:38:32.199Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2026-02-23T14:38:32.201Z [DEBUG] Writing to temp file: /home/user/app/src/pages/DashboardOverview.tsx.tmp.484.1771857512201
+2026-02-23T14:38:32.201Z [DEBUG] Preserving file permissions: 100644
+2026-02-23T14:38:32.202Z [DEBUG] Temp file written successfully, size: 26442 bytes
+2026-02-23T14:38:32.202Z [DEBUG] Applied original permissions to temp file
+2026-02-23T14:38:32.202Z [DEBUG] Renaming /home/user/app/src/pages/DashboardOverview.tsx.tmp.484.1771857512201 to /home/user/app/src/pages/DashboardOverview.tsx
+2026-02-23T14:38:32.202Z [DEBUG] File /home/user/app/src/pages/DashboardOverview.tsx written atomically
+2026-02-23T14:38:32.203Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2026-02-23T14:38:32.203Z [DEBUG] Found 5 hook matchers in settings
+2026-02-23T14:38:32.203Z [DEBUG] Matched 1 unique hooks for query "Edit" (1 before deduplication)
+2026-02-23T14:38:32.212Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-23T14:38:32.212Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-23T14:38:32.213Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-23T14:38:32.213Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-23T14:38:32.213Z [DEBUG] autocompact: tokens=80655 threshold=167000 effectiveWindow=180000
+2026-02-23T14:38:32.218Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:38:32.218Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:38:32.218Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:38:32.218Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:38:32.218Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:38:33.295Z [DEBUG] Stream started - received first chunk
+2026-02-23T14:38:33.607Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-02-23T14:38:33.607Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-02-23T14:38:33.607Z [DEBUG] Found 0 hook matchers in settings
+2026-02-23T14:38:33.607Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-23T14:38:44.497Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-02-23T14:38:44.498Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:38:44.498Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:38:44.498Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:38:44.498Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-02-23T14:38:44.498Z [DEBUG] Found 5 hook matchers in settings
+2026-02-23T14:38:44.498Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-23T14:38:44.498Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:38:44.498Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:38:44.500Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-23T14:38:44.500Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-23T14:38:44.500Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-23T14:38:44.500Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-23T14:38:44.500Z [DEBUG] autocompact: tokens=80844 threshold=167000 effectiveWindow=180000
+2026-02-23T14:38:44.505Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:38:44.505Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:38:44.505Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:38:44.505Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:38:44.505Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:38:46.516Z [DEBUG] Stream started - received first chunk
+2026-02-23T14:38:46.569Z [ERROR] Error streaming, falling back to non-streaming mode: {"type":"error","error":{"details":null,"type":"overloaded_error","message":"Overloaded"},"request_id":"req_011CYRAwEKAtKfLbbZsCnGmo"}
+2026-02-23T14:38:46.569Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-23T14:38:46.569Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-23T14:38:46.569Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-23T14:38:46.570Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-02-23T14:38:47.567Z [DEBUG] executePreToolHooks called for tool: mcp__deploy_tools__deploy_to_github
+2026-02-23T14:38:47.567Z [DEBUG] Getting matching hook commands for PreToolUse with query: mcp__deploy_tools__deploy_to_github
+2026-02-23T14:38:47.567Z [DEBUG] Found 0 hook matchers in settings
+2026-02-23T14:38:47.567Z [DEBUG] Matched 0 unique hooks for query "mcp__deploy_tools__deploy_to_github" (0 before deduplication)
+2026-02-23T14:38:47.569Z [DEBUG] MCP server "deploy_tools": Calling MCP tool: deploy_to_github
+2026-02-23T14:38:47.911Z [ERROR] API error (attempt 1/11): 529 529 {"type":"error","error":{"type":"overloaded_error","message":"Overloaded"},"request_id":"req_011CYRAwPAj3vpafpuUxNKrD"}
+2026-02-23T14:38:48.489Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
